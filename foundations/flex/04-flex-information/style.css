@@ -7,9 +7,61 @@ img {
   height: 100px;
 }
 
+.body{
+  display: flex;
+  gap: 52px;
+  justify-content: center;
+  flex-direction: column;
+}
+
 .title {
   font-size: 36px;
   font-weight: 900;
+  margin: auto;
+}
+
+.elements{
+  display: flex;
+  gap: 52px;
+  flex-wrap: nowrap;
+  align-items: center;
+  flex-direction: row;
+}
+
+.berberry{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: auto;
+}
+
+.chilli{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: auto;
+}
+
+.pepper{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: auto;
+}
+
+.saffron{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: auto;
+}
+
+img{
+  margin: auto;
 }
 
 /* do not edit this footer */

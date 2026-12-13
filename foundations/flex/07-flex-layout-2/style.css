@@ -4,6 +4,11 @@ body {
   min-height: 100vh;
 }
 
+ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 .header {
   height: 72px;
   background: darkmagenta;
@@ -20,10 +25,44 @@ body {
   width: 300px;
   background: royalblue;
   box-sizing: border-box;
+  display: flex;
 }
 
 .card {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
+}
+
+.flex-body{
+  display:flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: row;
+}
+
+.header{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 50px;
+  font-weight: 900;
+}
+
+.content{
+display: flex;
+flex-wrap: wrap;
+padding: 48px;
+gap: 32px;
+}
+
+.card{
+width: 300px;
+padding: 16px;
+}
+
+.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
